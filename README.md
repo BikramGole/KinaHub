@@ -2,6 +2,8 @@
 
 **KinaHub** is a modern, scalable e-commerce and CRM platform designed to connect local sellers with customers through intelligent, location-aware shopping experiences. Originally developed as an On-the-Job Training (OJT) project, it has evolved into a fully deployed full-stack application with cloud-native infrastructure.
 
+![KinaHub storefront homepage](docs/screenshot.webp)
+
 ---
 
 ## 📽️ Project Demo
